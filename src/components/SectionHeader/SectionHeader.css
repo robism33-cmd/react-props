@@ -1,0 +1,22 @@
+.skyriausAntraste {
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.skyriausAntraste-virsus {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.skyriausAntraste-pavadinimas {
+  margin: 6px 0 8px;
+  font-size: 26px;
+}
+
+.skyriausAntraste-tekstas {
+  margin: 0;
+  color: #334155;
+}

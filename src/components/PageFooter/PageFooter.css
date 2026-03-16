@@ -1,0 +1,11 @@
+.footerBlokas {
+  border: 2px solid #1f2937;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.footerTurinys {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+}

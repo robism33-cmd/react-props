@@ -1,0 +1,36 @@
+.poraste {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.poraste-pavadinimas {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.poraste-tekstas {
+  margin: 0;
+  color: #334155;
+}
+
+.poraste-nuorodos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (max-width: 700px) {
+  .poraste {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,14 @@
+.apieMusBlokas {
+  border: 2px solid #1f2937;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.apieMusTurinys {
+  min-height: 95px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 0;
+}

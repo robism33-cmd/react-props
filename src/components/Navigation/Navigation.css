@@ -1,0 +1,31 @@
+.navigacija {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.navigacija-logotipas {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.navigacija-sarasas {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  color: #334155;
+}
+
+@media (max-width: 700px) {
+  .navigacija {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

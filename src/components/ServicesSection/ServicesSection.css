@@ -1,0 +1,24 @@
+.paslaugosBlokas {
+  border: 2px solid #1f2937;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.paslaugosTurinys {
+  border: 2px solid #1f2937;
+  padding: 10px;
+  margin-top: 8px;
+}
+
+.paslauguTinklelis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 800px) {
+  .paslauguTinklelis {
+    grid-template-columns: 1fr;
+  }
+}

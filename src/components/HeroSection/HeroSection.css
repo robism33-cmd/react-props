@@ -1,0 +1,46 @@
+.hero {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 24px 16px;
+}
+
+.hero-etikete {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.hero-antraste {
+  margin: 0 0 8px;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.hero-tekstas {
+  margin: 0;
+  max-width: 720px;
+  color: #334155;
+}
+
+.hero-mygtukai {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.hero-mygtukas {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #111827;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.hero-mygtukas-pagrindinis {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}

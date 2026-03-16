@@ -1,0 +1,44 @@
+.propsSarasas {
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.propsSarasas-pavadinimas {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.propsSarasas-lentele {
+  margin: 0;
+}
+
+.propsSarasas-eilute {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+  border-bottom: 1px solid #eef2f6;
+  padding: 8px 0;
+}
+
+.propsSarasas-eilute dt {
+  font-weight: 700;
+}
+
+.propsSarasas-eilute dd {
+  margin: 0;
+  color: #334155;
+}
+
+.propsSarasas-pastaba {
+  margin: 12px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .propsSarasas-eilute {
+    grid-template-columns: 1fr;
+  }
+}
